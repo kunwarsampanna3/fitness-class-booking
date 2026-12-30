@@ -1,0 +1,3 @@
+GitHub repository URL: https://github.com/kunwarsampanna3/fitness-class-booking
+Live GitHub Pages URL: https://kunwarsampanna3.github.io/fitness-class-booking/
+Final commit hash: PASTE-FULL-HASH-HERE
