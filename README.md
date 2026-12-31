@@ -76,8 +76,9 @@ TODO: write 250 to 400 words.
 ## AI tools declaration
 
 - **Tool:** Claude (Anthropic)
-- **Purpose:** Used to interpret the brief, choose the domain, write the code, tests, styling, sample data and this README, and match the code to the techniques taught in the module.
-- **Extent:** Claude generated almost all of the code. TODO: add what you changed, tested and wrote yourself.
+- **What it did:** Claude explained the brief, suggested the topic, and wrote the code, tests, styling, sample data and this README. It also matched the structure to the techniques taught in the module, tested the app in a browser, took the screenshots, and helped with Git and deployment.
+- **How much:** Claude generated almost all of the code.
+- **What I did:** I chose the topic from the suggestions, picked the photos and the colour style, ran the app on my computer, and set up the GitHub repository.
 
 ## Credits
 
